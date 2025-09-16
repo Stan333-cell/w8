@@ -1,0 +1,123 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom animations and effects */
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 0.8; }
+}
+
+@keyframes gradient-shift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes subtle-drift {
+  0%, 100% { transform: translateX(0px) translateY(0px); }
+  25% { transform: translateX(10px) translateY(-5px); }
+  50% { transform: translateX(-5px) translateY(-10px); }
+  75% { transform: translateX(-10px) translateY(5px); }
+}
+
+@keyframes gentle-pulse {
+  0%, 100% { opacity: 0.3; transform: scale(1); }
+  50% { opacity: 0.6; transform: scale(1.05); }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 3s ease-in-out infinite;
+}
+
+.animate-gradient {
+  background-size: 200% 200%;
+  animation: gradient-shift 8s ease infinite;
+}
+
+.animate-subtle-drift {
+  animation: subtle-drift 12s ease-in-out infinite;
+}
+
+.animate-gentle-pulse {
+  animation: gentle-pulse 4s ease-in-out infinite;
+}
+
+/* Animation delays for orbs */
+.delay-100 { animation-delay: 100ms; }
+.delay-200 { animation-delay: 200ms; }
+.delay-300 { animation-delay: 300ms; }
+.delay-400 { animation-delay: 400ms; }
+.delay-500 { animation-delay: 500ms; }
+.delay-600 { animation-delay: 600ms; }
+.delay-700 { animation-delay: 700ms; }
+.delay-800 { animation-delay: 800ms; }
+.delay-900 { animation-delay: 900ms; }
+.delay-1000 { animation-delay: 1000ms; }
+.delay-1100 { animation-delay: 1100ms; }
+.delay-1200 { animation-delay: 1200ms; }
+.delay-1300 { animation-delay: 1300ms; }
+
+/* Background patterns */
+.bg-pattern-dots {
+  background-image: radial-gradient(circle, rgba(255, 195, 0, 0.1) 1px, transparent 1px);
+  background-size: 30px 30px;
+}
+
+.bg-pattern-grid {
+  background-image: 
+    linear-gradient(rgba(255, 195, 0, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 195, 0, 0.05) 1px, transparent 1px);
+  background-size: 50px 50px;
+}
+
+.bg-pattern-subtle {
+  background-image: radial-gradient(circle at 25% 25%, rgba(255, 195, 0, 0.03) 0%, transparent 50%),
+                    radial-gradient(circle at 75% 75%, rgba(255, 195, 0, 0.02) 0%, transparent 50%);
+}
+
+/* Gradient backgrounds */
+.bg-gradient-radial {
+  background: radial-gradient(ellipse at center, rgba(255, 195, 0, 0.1) 0%, transparent 70%);
+}
+
+.bg-gradient-soft {
+  background: linear-gradient(135deg, rgba(255, 195, 0, 0.08) 0%, transparent 30%, rgba(255, 195, 0, 0.04) 70%, transparent 100%);
+}
+
+.bg-gradient-flow {
+  background: linear-gradient(45deg, transparent 0%, rgba(255, 195, 0, 0.05) 25%, transparent 50%, rgba(255, 195, 0, 0.03) 75%, transparent 100%);
+}
+
+/* Section spacing improvements */
+section {
+  position: relative;
+}
+
+/* Enhanced section dividers */
+.section-divider {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(to right, transparent, rgba(255, 195, 0, 0.3), transparent);
+}
+
+.section-divider-subtle {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(to right, transparent, rgba(255, 195, 0, 0.15), transparent);
+}
